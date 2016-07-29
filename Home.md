@@ -53,6 +53,8 @@ Ideally, the most legible body typography contains between [between 45 and 75 ch
         `});`
      `</script>`
 
+    Note that all the apostrophes (') are artifacts of the Wiki and not part of the code.
+
 To actually display my logo, I put my logo in a different Custom HTML particle, which will show on the front end, and put the word logo-text in the block CSS ID.
 
 5 - In your CSS style sheet or in your [Custom.scss](http://docs.gantry.org/gantry5/tutorials/adding-a-custom-style-sheet), the element's font-size should be in em units for FlowType to affect font size.
@@ -74,10 +76,12 @@ To actually display my logo, I put my logo in a different Custom HTML particle, 
      `H5 {font-size: .83em; }`
      `H6 {font-size: .75em; }`
 
-     `\#logo-text`
+     `#logo-text`
       `{`
          `font-size: 1.75em;                  /* example */`
       `}`
+
+    Note that all the apostrophes (') are artifacts of the Wiki and not part of the code.
 
 6 - In Gantry 5 / your template name / Base Outline / Page Settings / Atoms / JavaScript Frameworks / JQuery, tick Framework over to green. Apply and save. That activates jQuery as a resource.
 
