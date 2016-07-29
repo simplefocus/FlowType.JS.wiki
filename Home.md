@@ -60,11 +60,15 @@ To actually display my logo, I put my logo in a different Custom HTML particle, 
 5 - In your CSS style sheet or in your [Custom.scss](http://docs.gantry.org/gantry5/tutorials/adding-a-custom-style-sheet), the element's font-size should be in em units for FlowType to affect font size. For example:
 
 `     Body`
+
      `{`
+
        `font-size: 1em;                  /* example */`
+
      `}`
 
      `h1,h2,h3,h4,h5,h6,p`
+
      `{`
        `line-height: 1.45;                /* recommended */`
      `}`
