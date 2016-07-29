@@ -45,7 +45,7 @@ Ideally, the most legible body typography contains between [between 45 and 75 ch
                `fontRatio: 35                /* Notice there is NO comma after fontRation: 35  */`
            `});`
 
-            `jquery("\#logo-text").flowtype({     /* Example: \#logo-text is a div ID that I used to have my logo font affected by Flowtype. */`
+            `jquery("#logo-text").flowtype({     /* Example: #logo-text is a div ID that I used to have my logo font affected by Flowtype. */`
                 `minFont: 8,`
                 `maxFont : 40,`
                 `fontRatio: 30`
