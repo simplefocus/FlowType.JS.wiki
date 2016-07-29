@@ -14,6 +14,7 @@ Ideally, the most legible body typography contains between [between 45 and 75 ch
 
  1) Download the flowtype.js file.
  [Download the latest release](https://github.com/simplefocus/FlowType.JS/archive/v1.1.0.zip).
+
     a. Replace $( with jquery(
     When I did it, there were only two replacements.
 
@@ -33,7 +34,7 @@ Ideally, the most legible body typography contains between [between 45 and 75 ch
            //  jquery('body').flowtype({
            //   minimum   : 500,      pixel units. You set min and max width of browser window for FlowType action. 
            //   maximum   : 1200,
-           //   minFont   : 12,         pixel units. You set min and max font size for FlowType action. `
+           //   minFont   : 12,         pixel units. You set min and max font size for FlowType action. 
            //   maxFont   : 20,
            //   fontRatio: 35           Integer only. Smaller number makes font shrink faster as browser window narrows. fontRatio is the ratio of character string width / line height. 
            //   });
