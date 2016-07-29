@@ -26,7 +26,7 @@ Ideally, the most legible body typography contains between [between 45 and 75 ch
 
  4) In the Custom HTML particle paste the flowtype call script, for example:
 
-`<script src="your-path-to-this-file/flowtype.js"></script>
+<script src="your-path-to-this-file/flowtype.js"></script>
 
 <script type="text/javascript"> 
         jquery = jQuery.noConflict();
@@ -51,13 +51,13 @@ Ideally, the most legible body typography contains between [between 45 and 75 ch
                 fontRatio: 30
             });
         });
-    </script>`
+    </script>
 
 To actually display my logo, I put my logo in a different Custom HTML particle, which will show on the front end, and put the word logo-text in the block CSS ID.
 
 5 - In your CSS style sheet or in your [Custom.scss](http://docs.gantry.org/gantry5/tutorials/adding-a-custom-style-sheet), the element's font-size should be in em units for FlowType to affect font size.
 
-`Body
+Body
 {
    font-size: 1em;                  /* example */
 }
@@ -77,7 +77,7 @@ H6 {font-size: .75em; }
 #logo-text
 {
    font-size: 1.75em;                  /* example */
-}`
+}
 
 6 - In Gantry 5 / your template name / Base Outline / Page Settings / Atoms / JavaScript Frameworks / JQuery, tick Framework over to green. Apply and save. That activates jQuery as a resource.
 
