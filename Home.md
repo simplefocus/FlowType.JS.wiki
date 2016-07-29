@@ -28,11 +28,11 @@ Ideally, the most legible body typography contains between [between 45 and 75 ch
 
      '<script src="your-path-to-this-file/flowtype.js"></script>'
 
-'     <script type="text/javascript">' 
+     '<script type="text/javascript">' 
           `jquery = jQuery.noConflict();`
           `jquery(document).ready(function() {`
            `//  jquery('body').flowtype({`
-           `//   minimum   : 500,      pixel units. You set min and max width of browser window for FlowType action. `
+           `//   minimum   : 500,      pixel units. You set min and max width of browser window for FlowType action.'
            `//   maximum   : 1200,`
            `//   minFont   : 12,         pixel units. You set min and max font size for FlowType action. `
            `//   maxFont   : 20,`
