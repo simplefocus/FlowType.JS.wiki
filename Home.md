@@ -26,7 +26,7 @@ Ideally, the most legible body typography contains between [between 45 and 75 ch
 
  4) In the Custom HTML particle paste the flowtype call script, for example:
 
-`     <script src="your-path-to-this-file/flowtype.js"></script>'
+     '<script src="your-path-to-this-file/flowtype.js"></script>'
 
 '     <script type="text/javascript">' 
           `jquery = jQuery.noConflict();`
