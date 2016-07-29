@@ -57,7 +57,7 @@ Ideally, the most legible body typography contains between [between 45 and 75 ch
 
 To actually display my logo, I put my logo in a different Custom HTML particle, which will show on the front end, and put the word logo-text in the block CSS ID.
 
-5 - In your CSS style sheet or in your [Custom.scss](http://docs.gantry.org/gantry5/tutorials/adding-a-custom-style-sheet), the element's font-size should be in em units for FlowType to affect font size.
+5 - In your CSS style sheet or in your [Custom.scss](http://docs.gantry.org/gantry5/tutorials/adding-a-custom-style-sheet), the element's font-size should be in em units for FlowType to affect font size. For example:
 
 `     Body`
      `{`
@@ -93,7 +93,10 @@ This wonderful piece of magic has been brought to you by the team at [Simple Foc
 FlowType.JS is licensed under the MIT License. See the LICENSE.txt file for copy permission.
 
 This procedure and Readme was adapted for Gantry 5 by [Pintobuck](http://fraudstoppers.com/).
+
 Expert advice was received from:
+
 [@mahagr](https://github.com/mahagr) , Gantry 5 development project at Github.com; and forum development at Kunena.org
+
 [MrT](http://www.rockettheme.com/), Gantry 4 & Gantry 5 template development and expert support at Rockettheme.com
 
