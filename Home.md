@@ -26,58 +26,58 @@ Ideally, the most legible body typography contains between [between 45 and 75 ch
 
  4) In the Custom HTML particle paste the flowtype call script, for example:
 
-<script src="your-path-to-this-file/flowtype.js"></script>
+`    <script src="your-path-to-this-file/flowtype.js"></script>`
 
-<script type="text/javascript"> 
-        jquery = jQuery.noConflict();
-       jquery(document).ready(function() {
-           //  jquery('body').flowtype({
-           //   minimum   : 500,      pixel units. You set min and max width of browser window for FlowType action. 
-           //   maximum   : 1200,
-           //   minFont   : 12,         pixel units. You set min and max font size for FlowType action. 
-           //   maxFont   : 20,
-           //   fontRatio: 35           Integer only. Smaller number makes font shrink faster as browser window narrows. fontRatio is the ratio of character string width / line height. 
-           //   });
+     `<script type="text/javascript"> `
+          `jquery = jQuery.noConflict();`
+          `jquery(document).ready(function() {`
+           `//  jquery('body').flowtype({`
+           `//   minimum   : 500,      pixel units. You set min and max width of browser window for FlowType action. `
+           `//   maximum   : 1200,`
+           `//   minFont   : 12,         pixel units. You set min and max font size for FlowType action. `
+           `//   maxFont   : 20,`
+           `//   fontRatio: 35           Integer only. Smaller number makes font shrink faster as browser window narrows. fontRatio is the ratio of character string width / line height. `
+           `//   });`
 
-          jquery("body").flowtype({         /* Example: body is an element tag that you might choose to be affected by Flowtype. */
-               minFont: 12,
-               maxFont: 30,                 /* Notice there is a comma after maxFont: 30,  */
-               fontRatio: 35                /* Notice there is NO comma after fontRation: 35  */
-           });
+          `jquery("body").flowtype({         /* Example: body is an element tag that you might choose to be affected by Flowtype. */`
+               `minFont: 12,`
+               `maxFont: 30,                 /* Notice there is a comma after maxFont: 30,  */`
+               `fontRatio: 35                /* Notice there is NO comma after fontRation: 35  */`
+           `});`
 
-            jquery("#logo-text").flowtype({     /* Example: #logo-text is a div ID that I used to have my logo font affected by Flowtype. */
-                minFont: 8,
-                maxFont : 40,
-                fontRatio: 30
-            });
-        });
-    </script>
+            `jquery("\#logo-text").flowtype({     /* Example: \#logo-text is a div ID that I used to have my logo font affected by Flowtype. */`
+                `minFont: 8,`
+                `maxFont : 40,`
+                `fontRatio: 30`
+            `});`
+        `});`
+     `</script>`
 
 To actually display my logo, I put my logo in a different Custom HTML particle, which will show on the front end, and put the word logo-text in the block CSS ID.
 
 5 - In your CSS style sheet or in your [Custom.scss](http://docs.gantry.org/gantry5/tutorials/adding-a-custom-style-sheet), the element's font-size should be in em units for FlowType to affect font size.
 
-Body
-{
-   font-size: 1em;                  /* example */
-}
+`     Body`
+     `{`
+       `font-size: 1em;                  /* example */`
+     `}`
 
-h1,h2,h3,h4,h5,h6,p
-{
-   line-height: 1.45;                /* recommended */
-}
+     `h1,h2,h3,h4,h5,h6,p`
+     `{`
+       `line-height: 1.45;                /* recommended */`
+     `}`
 
-H1 {font-size: 2em;}                 /* examples */
-H2 {font-size: 1.5em;}    
-H3 {font-size: 1.25em;}  
-H4 {font-size: 1em;}      
-H5 {font-size: .83em; }
-H6 {font-size: .75em; }
+     `H1 {font-size: 2em;}                 /* examples */`
+     `H2 {font-size: 1.5em;}    `
+     `H3 {font-size: 1.25em;}  `
+     `H4 {font-size: 1em;}      `
+     `H5 {font-size: .83em; }`
+     `H6 {font-size: .75em; }`
 
-#logo-text
-{
-   font-size: 1.75em;                  /* example */
-}
+     `\#logo-text`
+      `{`
+         `font-size: 1.75em;                  /* example */`
+      `}`
 
 6 - In Gantry 5 / your template name / Base Outline / Page Settings / Atoms / JavaScript Frameworks / JQuery, tick Framework over to green. Apply and save. That activates jQuery as a resource.
 
