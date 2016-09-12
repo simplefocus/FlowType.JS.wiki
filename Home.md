@@ -92,7 +92,7 @@ This wonderful piece of magic has been brought to you by the team at [Simple Foc
 
 FlowType.JS is licensed under the MIT License. See the LICENSE.txt file for copy permission.
 
-This procedure and Readme was adapted for Gantry 5 by [Pintobuck](http://backgroundsearch.com/), who used it for his logo in a Gantry 5 Hydrogen template.
+This procedure and Readme was adapted for Gantry 5 by Pintobuck, who used it for his logo in a Gantry 5 Hydrogen template. You can see the [logo text](http://backgroundsearch.com/) contract or expand as you narrow or enlarge your browser window size.
 
 Expert advice was received from:
 
