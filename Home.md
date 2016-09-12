@@ -92,7 +92,7 @@ This wonderful piece of magic has been brought to you by the team at [Simple Foc
 
 FlowType.JS is licensed under the MIT License. See the LICENSE.txt file for copy permission.
 
-This procedure and Readme was adapted for Gantry 5 by [Pintobuck](http://fraudstoppers.com/).
+This procedure and Readme was adapted for Gantry 5 by [Pintobuck](http://backgroundsearch.com/).
 
 Expert advice was received from:
 
