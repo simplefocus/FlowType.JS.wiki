@@ -32,26 +32,44 @@ Ideally, the most legible body typography contains between [between 45 and 75 ch
           `jquery = jQuery.noConflict();`   
           `jquery(document).ready(function() {`   
            `//  jquery('body').flowtype({`   
-           `//   minimum   : 500,     pixel units. You set min and max width of browser window for FlowType action.'   
+           `//   minimum   : 500,     pixel units. You set min and max width of browser window for FlowType action.'  
+ 
            `//   maximum   : 1200,`   
+
            `//   minFont   : 12,         pixel units. You set min and max font size for FlowType action. `   
+
            `//   maxFont   : 20,`   
+
            `//   fontRatio: 35           Integer only. Smaller number makes font shrink faster as browser window narrows. fontRatio is the ratio of character string width / line height. `   
+
            `//   });`   
 
+
           `jquery("body").flowtype({         /* Example: body is an element tag that you might choose to be affected by Flowtype. */`   
+
                `minFont: 12,`   
+
                `maxFont: 30,                 /* Notice there is a comma after maxFont: 30,  */`   
+
                `fontRatio: 35                /* Notice there is NO comma after fontRation: 35  */`   
+
            `});`  
 
+
             `jquery("#logo-text").flowtype({     /* Example: #logo-text is a div ID that I used to have my logo font affected by Flowtype. */`   
+
                 `minFont: 8,`   
+
                 `maxFont : 40,`   
+
                 `fontRatio: 30`   
+
             `});`   
+
         `});`   
+
      `</script>`   
+
 
     Note that all the apostrophes (') are artifacts of the Wiki and not part of the code.   
 
