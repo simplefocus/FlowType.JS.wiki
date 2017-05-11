@@ -32,7 +32,7 @@ Ideally, the most legible body typography contains between [between 45 and 75 ch
           `jquery = jQuery.noConflict();`  
           `jquery(document).ready(function() {`  
            `//  jquery('body').flowtype({`  
-           `//   minimum   : 500,      pixel units. You set min and max width of browser window for FlowType action.'  
+           `//   minimum   : 500,      pixel units. You set min and max width of browser window for FlowType action.'    
            `//   maximum   : 1200,`  
            `//   minFont   : 12,         pixel units. You set min and max font size for FlowType action. `  
            `//   maxFont   : 20,`  
@@ -53,9 +53,9 @@ Ideally, the most legible body typography contains between [between 45 and 75 ch
         `});`  
      `</script>`  
 
-    Note that all the apostrophes (') are artifacts of the Wiki and not part of the code.
+    Note that all the apostrophes (') are artifacts of the Wiki and not part of the code.  
 
-To actually display my logo, I put my logo in a different Custom HTML particle, which will show on the front end, and put the word logo-text in the block CSS ID.
+To actually display my logo, I put my logo in a different Custom HTML particle, which will show on the front end, and put the word logo-text in the block CSS ID.  
 
 5 - In your CSS style sheet or in your [Custom.scss](http://docs.gantry.org/gantry5/tutorials/adding-a-custom-style-sheet), the element's font-size should be in em units for FlowType to affect font size. For example:
 
